@@ -1,0 +1,63 @@
+body {
+    background: linear-gradient(to bottom, blue, lightpurple);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+}
+
+input[type="text"]:focus {
+    border-color: blue;
+    outline: none; /* Remove the default focus outline */
+}
+
+button[type="submit"] {
+    background-color: darkblue;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: lightblue;
+    color: black;
+}
+
+#errorMessage {
+    color: red;
+    font-size: small;
+    display: block;
+    margin-top: 5px;
+}
+
+ul#daftar {
+    list-style: none;
+    padding: 0;
+}
+
+ul#daftar li {
+    margin-bottom: 8px;
+    color: darkgray;
+}
+
+input[type="text"].invalid {
+    border-color: red;
+}
+
+input[type="text"].valid {
+    border-color: green;
+}
